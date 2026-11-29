@@ -18,3 +18,4 @@ Please review the [STAT 312 HW Assignment & Quiz policies ](https://docs.google.
 - [HW Assignment 4](assignments/HW-04.pdf), due 10/16
 - [HW Assignment 5](assignments/HW-05.pdf), due 10/30
 - [HW Assignment 6](assignments/HW-06.pdf), due 11/06
+- [HW Assignment 7](assignments/HW-07.pdf), due 12/04
