@@ -42,6 +42,7 @@ website:
     - id: activities
       title: "Activities"
       contents:
+          - "activities/Exam-3.qmd"
           - "activities/Unit-09-Linear-Regression.qmd"
           - "activities/Exam2.qmd"
           - "activities/Unit-C-Two-Sample Inference.qmd"
@@ -58,6 +59,8 @@ website:
           - "activities/Unit-03-Probability.qmd"
           - "activities/Unit-R.A-Intro-R.qmd"
           - "activities/Unit-01-02A-Intro-Descriptive.qmd"
+
+
 
 
 
