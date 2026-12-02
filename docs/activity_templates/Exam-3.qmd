@@ -47,9 +47,9 @@ knitr::opts_chunk$set(
 
 ::: {.incremental}
 
-- [Final Exam Part 1 Review](/handout/Final_Exam_Review_Part1.pdf) and it's [solution](/handout/Final_Exam_Review-Solution.pdf)
+- [Final Exam Review](/handout/Final_Exam_Review.pdf) and it's [solution](/handout/Final_Exam_Review-Solution.pdf)
 
-- Watch a past video on the [Final Exam Review Part 1](https://youtu.be/_V9BnvfOLB0?si=_xGBVj2d-I3EGdKL). Pay particular attention on the corrections on the video:
+- Watch a past video on the [Final Exam Review](https://youtu.be/_V9BnvfOLB0?si=_xGBVj2d-I3EGdKL). Pay particular attention on the corrections on the video:
 
 
 (1) **Boxplots, part (c):** The answer is *Yes*. The GRE upper whisker 
