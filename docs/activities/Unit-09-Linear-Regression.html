@@ -4232,8 +4232,9 @@ window.Quarto = {
   <li><a href="#handouts" id="toc-handouts" class="nav-link" data-scroll-target="#handouts">Handouts</a></li>
   <li><a href="#lecture-notes" id="toc-lecture-notes" class="nav-link" data-scroll-target="#lecture-notes">Lecture Notes</a></li>
   <li><a href="#practice-problems" id="toc-practice-problems" class="nav-link" data-scroll-target="#practice-problems">Practice Problems</a></li>
+  <li><a href="#lecture-videos" id="toc-lecture-videos" class="nav-link" data-scroll-target="#lecture-videos">Lecture Videos</a></li>
   </ul></li>
-  <li><a href="#multiple-linear-regression-in-r" id="toc-multiple-linear-regression-in-r" class="nav-link" data-scroll-target="#multiple-linear-regression-in-r">Multiple Linear Regression in R</a>
+  <li><a href="#multiple-linear-regression" id="toc-multiple-linear-regression" class="nav-link" data-scroll-target="#multiple-linear-regression">Multiple Linear Regression</a>
   <ul class="collapse">
   <li><a href="#the-height-data" id="toc-the-height-data" class="nav-link" data-scroll-target="#the-height-data">The height data</a></li>
   <li><a href="#import-and-check-the-data" id="toc-import-and-check-the-data" class="nav-link" data-scroll-target="#import-and-check-the-data">Import and check the data</a></li>
@@ -4257,7 +4258,9 @@ window.Quarto = {
   <li><a href="#relationship" id="toc-relationship" class="nav-link" data-scroll-target="#relationship">Relationship</a></li>
   <li><a href="#our-example" id="toc-our-example" class="nav-link" data-scroll-target="#our-example">Our example</a></li>
   </ul></li>
-  <li><a href="#analysis-of-variance-anova-in-multiple-linear-regression" id="toc-analysis-of-variance-anova-in-multiple-linear-regression" class="nav-link" data-scroll-target="#analysis-of-variance-anova-in-multiple-linear-regression">Analysis of Variance (ANOVA) in Multiple Linear Regression</a></li>
+  </ul></li>
+  <li><a href="#analysis-of-variance-anova-in-multiple-linear-regression" id="toc-analysis-of-variance-anova-in-multiple-linear-regression" class="nav-link" data-scroll-target="#analysis-of-variance-anova-in-multiple-linear-regression">Analysis of Variance (ANOVA) in Multiple Linear Regression</a>
+  <ul class="collapse">
   <li><a href="#partitioning-the-total-variation" id="toc-partitioning-the-total-variation" class="nav-link" data-scroll-target="#partitioning-the-total-variation">Partitioning the total variation</a>
   <ul class="collapse">
   <li><a href="#total-sum-of-squares" id="toc-total-sum-of-squares" class="nav-link" data-scroll-target="#total-sum-of-squares">Total sum of squares</a></li>
@@ -4349,16 +4352,24 @@ window.Quarto = {
 <div class="incremental">
 <ul class="incremental">
 <li><p><strong>Practice Problems (PP)</strong> are essential for strengthening your understanding, building confidence, and exploring the concepts covered in class.</p></li>
-<li><p>The <strong>Unit 09 Practice Problems</strong> will be available in Practice Problems tab of the course website soon.</p></li>
+<li><p>The <strong>Unit 09 Practice Problems</strong> are available in Practice Problems tab of the course website soon.</p></li>
 <li><p>Complete the relevant Practice Problems as we progress through the unit.</p></li>
 <li><p>Make sure you have completed and reviewed the Practice Problems <strong>before attempting the corresponding HW assignment</strong>.</p></li>
 </ul>
 </div>
-<p>data_path &lt;- “../handout/heightfile.txt”</p>
+</section>
+<section id="lecture-videos" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="lecture-videos">Lecture Videos</h2>
+<div class="incremental">
+<ul class="incremental">
+<li><p>Watch the lecture video on <a href="https://youtu.be/kYuIU349NsU">Multiple Linear Regression</a> and download the <a href="../handout/MLR_Slides.pdf">accompanying slides</a>. The video summarizes the <em>Multiple Linear Regression</em> section of this webpage. Please review the sections below for more detailed explanations and R codes.</p></li>
+<li><p>Watch the lecture video on <a href="https://youtu.be/VIwERXvtrm8">ANOVA in MLR</a> and download the <a href="../handout/ANOVA_Slides.pdf">accompanying slides</a>. The video summarizes the <em>Analysis of Variance (ANOVA) in Multiple Linear Regression</em> section of this webpage. Please review the sections below for more detailed explanations and R codes.</p></li>
+</ul>
+</div>
 </section>
 </section>
-<section id="multiple-linear-regression-in-r" class="level1">
-<h1>Multiple Linear Regression in R</h1>
+<section id="multiple-linear-regression" class="level1">
+<h1>Multiple Linear Regression</h1>
 <section id="the-height-data" class="level2">
 <h2 class="anchored" data-anchor-id="the-height-data">The height data</h2>
 <p>We will reproduce the analysis from the lecture slides using <code>heightfile.txt</code>. There are 30 observations and five numerical variables:</p>
@@ -4787,8 +4798,9 @@ R_{\mathrm{adj}}^2
 <p><strong>Adjusted <span class="math inline">\(R^2\)</span> favors the simplified model here</strong>, although model selection should also consider the research question and diagnostic plots.</p>
 </section>
 </section>
-<section id="analysis-of-variance-anova-in-multiple-linear-regression" class="level2">
-<h2 class="anchored" data-anchor-id="analysis-of-variance-anova-in-multiple-linear-regression">Analysis of Variance (ANOVA) in Multiple Linear Regression</h2>
+</section>
+<section id="analysis-of-variance-anova-in-multiple-linear-regression" class="level1">
+<h1>Analysis of Variance (ANOVA) in Multiple Linear Regression</h1>
 <p>In multiple linear regression, we are interested not only in estimating the regression coefficients but also in determining whether the explanatory variables are statistically useful in explaining the variation in the response variable.</p>
 <p>Recall the population multiple linear regression model:</p>
 <p><span class="math display">\[
@@ -4806,7 +4818,6 @@ Y = \beta_0 + \beta_1X_1 + \beta_2X_2 +
 <li>Variation not explained by the fitted regression model.</li>
 </ul>
 <p>ANOVA also allows us to conduct hypothesis tests to determine whether a regression model, or a subset of its predictors, provides a statistically significant improvement in fit.</p>
-</section>
 <section id="partitioning-the-total-variation" class="level2">
 <h2 class="anchored" data-anchor-id="partitioning-the-total-variation">Partitioning the total variation</h2>
 <p>Recall the following quantities from simple linear regression. The same definitions apply to multiple linear regression.</p>

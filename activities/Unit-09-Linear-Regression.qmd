@@ -77,7 +77,7 @@ Always prioritize the Class Notes (+Handouts) if you notice any difference in no
 
 - **Practice Problems (PP)** are essential for strengthening your understanding, building confidence, and exploring the concepts covered in class.
 
-- The **Unit 09 Practice Problems** will be available in Practice Problems tab of the course website soon.
+- The **Unit 09 Practice Problems** are available in Practice Problems tab of the course website soon.
 
 - Complete the relevant Practice Problems as we progress through the unit.
 
@@ -85,9 +85,20 @@ Always prioritize the Class Notes (+Handouts) if you notice any difference in no
 
 :::
 
-data_path <- "../handout/heightfile.txt"
 
-# Multiple Linear Regression in R
+## Lecture Videos {-}
+
+::: {.incremental}
+
+- Watch the lecture video on [Multiple Linear Regression](https://youtu.be/kYuIU349NsU) and download the [accompanying slides](/handout/MLR_Slides.pdf). The video summarizes the *Multiple Linear Regression* section of this webpage. Please review the sections below for more detailed explanations and R codes.
+
+- Watch the lecture video on [ANOVA in MLR](https://youtu.be/VIwERXvtrm8) and download the [accompanying slides](/handout/ANOVA_Slides.pdf). The video summarizes the *Analysis of Variance (ANOVA) in Multiple Linear Regression* section of this webpage. Please review the sections below for more detailed explanations and R codes.
+
+:::
+
+
+
+# Multiple Linear Regression 
 
 ## The height data
 
@@ -426,7 +437,7 @@ selection should also consider the research question and diagnostic plots.
 
 
 
-## Analysis of Variance (ANOVA) in Multiple Linear Regression
+# Analysis of Variance (ANOVA) in Multiple Linear Regression
 
 In multiple linear regression, we are interested not only in 
 estimating the regression coefficients but also in determining 
